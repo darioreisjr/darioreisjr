@@ -218,14 +218,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚽ <a href="https://github.com/darioreisjr/copadomundo2026">Bolão Copa do Mundo 2026</a></h3>
-      <p>Aplicação web de bolão com apostas de placar, ranking em tempo real e geração de jogos via IA.</p>
+      <h3>📡 <a href="https://github.com/darioreisjr/radar-de-lives">Radar de Lives</a></h3>
+      <p>Encontra transmissões públicas de GTA 6 ao vivo no YouTube, Twitch e Kick, com busca, filtros por plataforma e player oficial.</p>
       <p>
-        <code>Vue 3</code> <code>Vuetify</code> <code>Pinia</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Google Gemini</code>
+        <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>YouTube</code> <code>Twitch</code> <code>Kick</code>
       </p>
       <ul>
-        <li>✔ Auth, RLS e Storage do Supabase, com regras de negócio de pontuação</li>
-        <li>✔ No ar em <a href="https://bolaocopa26.darioreis.dev/">bolaocopa26.darioreis.dev</a></li>
+        <li>✔ Lista unificada de lives, com filtros por plataforma e idioma</li>
+        <li>✔ No ar em <a href="https://radardelives.darioreis.dev/">radardelives.darioreis.dev</a></li>
       </ul>
     </td>
     <td width="50%" valign="top">
